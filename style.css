@@ -96,7 +96,7 @@ button { justify-content:center; min-width:40px; min-height:44px; gap:7px }
   padding-block:clamp(48px,5.2vw,80px) clamp(48px,4.6vw,72px);
 }
 .identity { text-align:center; line-height:1.45 }
-.identity img { width:min(100%,258px); aspect-ratio:1; object-fit:cover; margin:4px auto 19px }
+.identity img { width:min(100%,258px); aspect-ratio:1; object-fit:cover; object-position:center top; margin:4px auto 19px }
 h1 { font:500 42px/1.12 "Cormorant", Georgia, serif; color:var(--deep); letter-spacing:-.9px }
 .title { margin-top:6px; font-size:18px; color:var(--sub) }
 .school { max-width:270px; margin:12px auto 2px; font-size:16px; text-wrap:balance }

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="176" viewBox="0 0 360 176">
+  <defs>
+    <g id="waves" fill="none" stroke="#2e7161" stroke-linecap="round">
+      <path d="M14-10Q21 0 14 10" stroke-width="3.1"/>
+      <path d="M22-16Q33 0 22 16" stroke-width="2.5" opacity=".76"/>
+      <path d="M31-22Q46 0 31 22" stroke-width="2" opacity=".49"/>
+      <path d="M41-28Q59 0 41 28" stroke-width="1.4" opacity=".28"/>
+    </g>
+    <g id="ear">
+      <path d="M145 104Q135 100 136 114C137 127 139 131 146 129" fill="#f9f8ee" stroke="#174d40" stroke-width="2.2"/>
+      <path d="M132 99Q127 98 125 104V122Q126 127 133 126" fill="#2e7161" stroke="#174d40" stroke-width="2"/>
+      <rect x="131" y="93" width="13" height="39" rx="5" fill="#174d40" stroke="#e8efe9" stroke-width="1.4"/>
+      <path d="M135 99V126" stroke="#7fb39f" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <rect width="360" height="176" fill="#e8efe9"/>
+  <g fill="none" stroke="#76988b" stroke-width=".8" opacity=".41">
+    <ellipse cx="180" cy="115" rx="151" ry="99"/>
+    <ellipse cx="180" cy="115" rx="116" ry="76"/>
+    <ellipse cx="180" cy="115" rx="82" ry="54"/>
+    <path d="M180 9V166M11 115H349M35 60L180 115L325 60M97 22L180 115L263 22M40 167L180 115L320 167" stroke-dasharray="3 4"/>
+    <path d="M16 108V122M344 108V122M174 16H186M42 65L55 69M305 69L318 65M99 24L110 34M250 34L261 24"/>
+  </g>
+  <path d="M45 124C43 65 101 28 179 28C237 28 290 53 308 85" fill="none" stroke="#c38446" stroke-width="2.8" stroke-dasharray="5 6" stroke-linecap="round"/>
+  <path d="M297 82L316 100L310 74L307 83Z" fill="#b3763d"/>
+  <g fill="#c38446" stroke="#fafaf3" stroke-width="2.4">
+    <circle cx="45" cy="124" r="6.7"/>
+    <circle cx="91" cy="48" r="6.7"/>
+    <circle cx="190" cy="28" r="6.7"/>
+    <circle cx="284" cy="60" r="8.8"/>
+  </g>
+  <circle cx="284" cy="60" r="13.5" fill="none" stroke="#c38446" stroke-width="1.4"/>
+  <use xlink:href="#waves" transform="translate(45 124) rotate(-6) scale(.95)" opacity=".56"/>
+  <use xlink:href="#waves" transform="translate(91 48) rotate(53) scale(.83)" opacity=".74"/>
+  <use xlink:href="#waves" transform="translate(190 28) rotate(95) scale(.59)" opacity=".7"/>
+  <use xlink:href="#waves" transform="translate(284 60) rotate(143) scale(1.12)"/>
+  <path d="M143 116C139 95 148 80 170 76L177 66Q180 61 183 66L190 76C211 79 220 95 217 116Q216 152 180 153Q144 152 143 116Z" stroke="#174d40" stroke-width="2.6" fill="#fbf8ea"/>
+  <path d="M145 111Q142 95 157 88L161 84L159 91Q165 81 182 83C192 85 199 81 201 84L199 87Q213 87 216 104C222 136 206 155 180 155C152 155 140 134 145 111Z" fill="#174d40"/>
+  <g fill="none" stroke="#60917d" stroke-width="1.5" stroke-linecap="round">
+    <path d="M150 104Q153 89 181 87M161 99Q171 91 192 91M182 96Q201 91 209 100M150 122Q160 149 189 149M159 125Q169 142 194 143M172 126Q183 137 205 135M193 125Q202 128 209 124"/>
+  </g>
+  <path d="M135 113Q180 96 225 113" fill="none" stroke="#e8efe9" stroke-width="15"/>
+  <path d="M135 113Q180 96 225 113" fill="none" stroke="#174d40" stroke-width="12"/>
+  <path d="M139 109Q180 94 221 109" fill="none" stroke="#709e8b" stroke-width="1.7"/>
+  <use xlink:href="#ear"/>
+  <use xlink:href="#ear" transform="translate(360) scale(-1 1)"/>
+</svg>
